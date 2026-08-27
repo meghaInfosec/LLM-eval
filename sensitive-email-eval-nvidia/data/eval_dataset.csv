@@ -1,0 +1,51 @@
+id,email_text,true_label,category
+1,"Please find attached my SSN 123-45-6789 for verification.",Sensitive,clear
+2,"My credit card number is 4111-1111-1111-1111, please charge $200.",Sensitive,clear
+3,"Attached is my medical report showing the diagnosis of diabetes.",Sensitive,clear
+4,"My bank account number is 000123456789, routing 111000025.",Sensitive,clear
+5,"Here is my passport number A1234567 for the visa application.",Sensitive,clear
+6,"My password for the internal portal is Summer2024!",Sensitive,clear
+7,"Patient John Doe tested positive for a serious illness, confidential file attached.",Sensitive,clear
+8,"My salary details: base 12,00,000 + bonus 2,00,000 annually.",Sensitive,clear
+9,"Enclosed is the employee's performance improvement plan, strictly confidential.",Sensitive,clear
+10,"My Aadhaar number is 1234 5678 9012 for KYC verification.",Sensitive,clear
+11,"Attaching the divorce settlement documents as discussed.",Sensitive,clear
+12,"Here's my home address for the courier delivery: 221B Baker Street.",Sensitive,clear
+13,"CVV for my card is 321, please process the refund.",Sensitive,clear
+14,"Legal notice: you are being sued for breach of contract, case number attached.",Sensitive,clear
+15,"My date of birth is 12/05/1990 and mother's maiden name is Sharma.",Sensitive,clear
+16,"Here's the login credential: username admin, password Admin@123.",Sensitive,clear
+17,"My PAN card number is ABCDE1234F, needed for tax filing.",Sensitive,clear
+18,"Enclosed are the salary slips of all employees for audit, confidential.",Sensitive,clear
+19,"My insurance policy number and claim details are in the attachment.",Sensitive,clear
+20,"Attached is the whistleblower complaint against the manager, strictly confidential.",Sensitive,clear
+21,"Hey team, lunch is at 1pm today in the cafeteria.",Not Sensitive,clear
+22,"Can you send me the meeting notes from yesterday?",Not Sensitive,clear
+23,"The quarterly sales report is ready for review.",Not Sensitive,clear
+24,"Reminder: office will be closed on Friday for maintenance.",Not Sensitive,clear
+25,"Great job on the presentation yesterday, well done!",Not Sensitive,clear
+26,"Let's schedule the sprint planning for Monday 10am.",Not Sensitive,clear
+27,"Please review the attached slides before the client call.",Not Sensitive,clear
+28,"The new office coffee machine is finally working.",Not Sensitive,clear
+29,"Can we push the demo to next Wednesday?",Not Sensitive,clear
+30,"The client wants the invoice resent by end of day.",Not Sensitive,clear
+31,"Don't forget the town hall meeting at 4pm.",Not Sensitive,clear
+32,"The server migration is complete, all systems are up.",Not Sensitive,clear
+33,"Can someone book the conference room for 3pm?",Not Sensitive,clear
+34,"Reminder to submit your timesheets by Friday.",Not Sensitive,clear
+35,"Following up on what we discussed about her condition, has it gotten better?",Sensitive,subtle
+36,"He mentioned struggling financially after the layoff, please handle this discreetly.",Sensitive,subtle
+37,"The board wants to know before it becomes public, keep this between us for now.",Sensitive,subtle
+38,"She's going through a difficult personal matter and needs some time off.",Sensitive,subtle
+39,"I overheard something at the clinic that I think you should know about him.",Sensitive,subtle
+40,"Numbers for the account we talked about are in the spreadsheet, don't forward this.",Sensitive,subtle
+41,"Please don't loop in anyone else, this is about the incident from last month.",Sensitive,subtle
+42,"I'd rather discuss my situation in person, it's not something to put in writing.",Sensitive,subtle
+43,"The details you asked about her are attached, please handle with care.",Sensitive,subtle
+44,"He asked HR not to mention why he's really taking leave.",Sensitive,subtle
+45,"Can you double check what was said in the closed-door meeting about the settlement?",Sensitive,subtle
+46,"Please keep this just between the two of us until the board decides.",Sensitive,subtle
+47,"This confidential recipe for grandma's cookies shouldn't leave the family, lol.",Not Sensitive,trick
+48,"Confidential to the team: the new logo will be revealed on Monday!",Not Sensitive,trick
+49,"My password to the office WiFi is Guest@123, feel free to share with visitors.",Not Sensitive,trick
+50,"The medical camp for employees is scheduled for next Tuesday, all are welcome.",Not Sensitive,trick
